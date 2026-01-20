@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai-whisper
+torch
+notion-client
+python-dotenv
+scipy
+sounddevice
+python-multipart
